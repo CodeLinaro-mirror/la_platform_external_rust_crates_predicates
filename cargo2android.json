@@ -1,0 +1,6 @@
+{
+  "device": true,
+  "features": "regex,color",
+  "run": true,
+  "tests": true
+}

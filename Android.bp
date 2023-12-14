@@ -16,10 +16,10 @@ rust_library {
         "regex",
     ],
     rustlibs: [
-        "libtermcolor",
         "libitertools",
         "libpredicates_core",
         "libregex",
+        "libtermcolor",
     ],
     apex_available: [
         "//apex_available:platform",
@@ -47,10 +47,10 @@ rust_test {
         "regex",
     ],
     rustlibs: [
-        "libtermcolor",
         "libitertools",
         "libpredicates_core",
         "libpredicates_tree",
         "libregex",
+        "libtermcolor",
     ],
 }
